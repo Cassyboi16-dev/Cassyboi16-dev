@@ -67,4 +67,4 @@
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/Cassyboi16-dev">Cassyboi16-dev</a></i></p>
+<p align="center"><i>;) From <a href="https://github.com/Cassyboi16-dev">Cassyboi16-dev</a></i></p>
